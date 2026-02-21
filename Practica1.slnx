@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="API/API.csproj" />
+  <Project Path="AppLogic/AppLogic.csproj" Id="e20ed67b-2dcc-4f03-b863-c590bb1047ba" />
+  <Project Path="DTO/DTO.csproj" Id="9cd9f646-85db-4d70-a1a0-fa8287d244e9" />
+</Solution>
